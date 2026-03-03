@@ -1,0 +1,39 @@
+body {
+    -webkit-animation:name 2s infinite;
+}
+
+@-webkit-keyframes name {
+    0% {background-color:blue;}
+    10% {background-color:red;}
+    20% {background-color:green;}
+    30% {background-color:orange;}
+    40% {background-color:yellow;}
+    50% {background-color: aqua;}
+    60% {background-color: lime;}
+    70% {background-color: brown;}
+    80% {background-color: navy;}
+    90% {background-color: yellow;}
+    100% {background-color: violet;}
+}
+
+h1{
+    color: orange;
+    font-size: 4rem;
+    font-style: oblique;
+    @-webkit-keyframes name {
+        0% {rotate: calc(0deg);}
+        100% {rotate: calc(180)}
+    }
+}
+h2{
+    color: blue;
+    font-size: 8rem;
+    font-style: oblique;
+    rotate: calc(30deg)
+}
+h3{
+    color: green;
+    font-size: 6rem;
+    font-style: oblique;
+    rotate: calc(0deg)
+}
